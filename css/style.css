@@ -1,0 +1,391 @@
+:root {
+    --primaria : #0B0F1A;
+    --secundaria : #151d31;
+    --terciaria : #070a11;
+    --quarta : #ffffff;
+    --quinta : #242936;
+    --button : #d8d5d5;
+    --result : ;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Inter",sans-serif;
+    font-style: italic;
+}
+
+body{
+    background-color: var(--primaria);
+    display: flex;
+    justify-content: center;
+    
+}
+
+.container{
+    width: 95vw;
+    
+}
+
+header{
+    min-height: 10vh;
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .left, 
+header .right{
+    width: 50%;
+    height: 70%;
+    display: flex;
+    
+}
+
+
+header .left .logo{
+    display: flex;
+    width: 30%;
+    height: 100%;
+    min-width: 200px;
+}
+
+
+header .left .logo i{
+    color: #7C3AED;
+    width: 35%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    font-size: 40px;
+    padding-right: 2%;
+}
+
+header .left .logo .title{
+    width: 65%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding-bottom: 2%;
+}
+
+header .left .logo .title h1{
+    font-size: 18px;
+    color: var(--quarta);
+}
+
+header .left .logo .title p{
+    font-size: 17px;
+    color: #7C3AED;
+}
+
+header .left .h-menu{
+    display: flex;
+    width: 70%;
+    /* vai mudar */
+    min-width: 320px;
+    display: flex;
+    align-items: center;
+}
+
+header .left .h-menu a{
+    color: var(--quarta);
+    text-decoration: none;
+    font-size: 20px;
+    padding: 2%;
+}
+
+header .left .h-menu a:hover{
+    color: #7C3AED;
+    text-decoration: none;
+    padding: 2%;
+}
+
+header .left .h-menu .selected{
+    background-color: var(--secundaria);
+    border-radius: 7px;
+    color: #7C3AED;
+}
+
+header .right{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+}
+
+header .right .pesquisa {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+}
+
+header .right input{
+    background-color: var(--terciaria);
+    color:#7C3AED;
+    box-shadow:0 0 10px rgba(167, 152, 182, 0.45);
+    border: none;
+    height: 40px;
+    width: 100%;
+    padding-left: 6px;
+    position: relative;
+}
+
+header .right .pesquisa i{
+    position: absolute;
+    color: var(--quarta);
+    top: 50%;
+    transform: translateY(-50%);
+    right: 12px;
+}
+
+header .right .tema{
+    margin: 0 20px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    min-width: 50px;
+    position: relative;
+}
+
+header .right .tema .toggle{
+    background-color: var(--terciaria);
+    height: 25px;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+header .right .tema .toggle i{
+    color: var(--quarta);
+}
+
+header .right .tema .toggle button{
+    height: 20px;
+    width: 20px;
+    border: 1px solid;
+    border-radius: 25px;
+    position: absolute;
+    /* 1px e 26px */
+    left: 26px;
+    background-color:#7C3AED;
+    cursor: pointer;
+}
+
+header .right .tema .toggle .claro{
+    left: 1px;
+}
+
+header .right span{
+    color: var(--quarta);
+}
+
+/* // */
+
+section .banner{
+    width: 100%;
+    height: 420px;
+    border-radius: 5px;
+    padding: 2% 5%;
+    background-image: url(../assets/images/Gemini_Generated_Image_eym21seym21seym2.png);
+    background-size: cover;
+    background-position: 10% 40%;
+
+}
+
+section .banner .banner-texto{
+    width: 30%;
+    height: 90%;
+}
+
+section .banner .banner-texto span{
+    color: var(--quarta);
+    font-size: 14px;
+    padding: 7px;
+    border-radius: 10px;
+    background-color: var(--secundaria);
+}
+
+section .banner .banner-texto span i{
+    color: #7C3AED;
+}
+
+section .banner .banner-texto h2{
+    color: white;
+    margin-top: 20px;
+    font-size: 48px;
+}
+
+section .banner .banner-texto h3{
+    color: #7C3AED;
+    font-size: 48px;
+}
+
+section .banner .banner-texto p{
+    color: white;
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+section .banner .banner-texto a{
+    background-color: #7C3AED;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+section .banner .banner-texto button:hover{
+    background-color: #7a44d6;
+}
+
+section .banner .banner-texto button i{
+    margin: 0 10px;
+}
+
+section .banner .alterar{
+    display: flex;
+    justify-content: center;
+}
+
+section .banner .alterar input{
+    margin: 0 3px;
+    accent-color: #7C3AED;
+}
+
+/* // */
+
+section .lista-jogos{
+    height: 500px;
+}
+
+section .lista-jogos .container-lista-title{
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+section .lista-jogos .container-lista-title .lista-title i{
+    font-size: 30px;
+    color: #7C3AED;
+}
+
+section .lista-jogos .container-lista-title .lista-title span{
+    font-size: 20px;
+    color: var(--quarta);
+}
+
+section .lista-jogos .container-lista-title .ver-todos button{
+    color: var(--quarta);
+    background-color: var(--secundaria);
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+}
+
+section .lista-jogos .container-lista-jogos{
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+}
+
+section .lista-jogos .container-lista-jogos .card{
+    background-color: var(--secundaria);
+    width: 15%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+section .lista-jogos .container-lista-jogos .card .card-bg{
+    background-color: #fd00e8;
+    background-size: cover;
+    background-position: 50% 40%;
+    border-radius: 10px 10px;
+    width: 100%;
+    height: 60%;
+}
+
+section .lista-jogos .container-lista-jogos .card .card-info{
+    display: flex;
+    flex-direction: column;
+    padding: 5%;
+}
+
+section .lista-jogos .container-lista-jogos .card .card-info h5{
+    color: var(--quarta);
+    font-size: 16px;
+}
+
+section .lista-jogos .container-lista-jogos .card .card-info div{
+    margin: 5px 0 10px 0;
+}
+
+section .lista-jogos .container-lista-jogos .card .card-info span{
+    color:#7C3AED;
+    padding: 2px 5px;
+    border-radius: 8px;
+    background-color: #3f235757;
+    font-size: 16px;
+}
+
+section .lista-jogos .container-lista-jogos .card .card-info a{
+    color:#7C3AED;
+    padding: 7px 20px;
+    border: 1px solid #7a44d6;
+    border-radius: 8px;
+    background-color: var(--terciaria);
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* // */
+
+footer .historico{
+    margin-top: 50px;
+    background-color: var(--secundaria);
+    height: 170px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .historico .historico-card{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer .historico .historico-card .icone{
+    margin: 0 10px;
+}
+
+footer .historico .historico-card .icone i{
+    font-size: 45px;
+}
+
+footer .historico .historico-card .hist-dados{
+    display: flex;
+    flex-direction: column;
+}
+
+footer .historico .historico-card .hist-dados span{
+    color: var(--quarta);
+    font-size: 37px;
+}
+
+footer .historico .historico-card .hist-dados p{
+    color: var(--quarta);
+    font-size: 19px;
+}

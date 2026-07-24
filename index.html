@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>HUB</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <div class="left">
+                <div class="logo">
+                    <i class="fa-solid fa-dice"></i>
+                    <div class="title">
+                        <h1>Classic</h1>
+                        <p>Games</p>
+                    </div>
+
+                </div>
+
+                <div class="h-menu">
+                    <a class="selected" href="">Início</a>
+                    <a href="">Todos os jogos</a>
+                    <a href="">Favoritos</a>
+                    <a href="">Sobre</a>
+                </div>
+
+            </div>
+
+
+            <div class="right">
+                <div class="pesquisa">
+                    <input type="search" placeholder="Pesquisar Jogo...">
+                    <i class="fa-brands fa-sistrix"></i>
+                </div>
+
+                <div class="tema">
+                    <div class="toggle">
+                        <i class="fa-solid fa-moon"></i>
+                        <button onclick=trocartema() id="temabtn"></button>
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+
+                </div>
+                <span id="temaspan">Modo escuro</span>
+
+            </div>
+
+
+        </header>
+
+        <section>
+            <div class="banner">
+
+                <div class="banner-texto">
+                    <span>
+                        <i class="fa-solid fa-star"></i> EM DESTAQUE
+                    </span>
+                    <h2>PEDRA, PAPEL</h2>
+                    <h3>E TESOURA</h3>
+                    <p>Desafie o computador em <br>um clássico jogo de estratégia!</p>
+                    <a href="./games/pedra-papel-tesoura/index.html"><i class="fa-solid fa-play"></i> JOGAR AGORA</a>
+                </div>
+
+
+                <div class="alterar">
+                    <input checked type="radio" name="bg" id="">
+                    <input type="radio" name="bg" id="">
+                    <input type="radio" name="bg" id="">
+                </div>
+
+            </div>
+
+            <div class="lista-jogos">
+                <div class="container-lista-title">
+                    <div class="lista-title">
+                        <i class="fa-solid fa-dice"></i> <span>JOGOS POPULARES</span>
+                    </div>
+                    <div class="ver-todos">
+                        <button>Ver todos <i class="fa-solid fa-angle-right"></i> </button>
+                    </div>
+                </div>
+
+                <div class="container-lista-jogos">
+                    <div class="card">
+                        <div class="card-bg" style="background-image:url(../assets/images/card.png);"></div>
+                        <div class="card-info">
+                            <h5>Pedra,Papel e Tesoura</h5>
+                            <div><span>Sorte</span></div>
+                            <div class="card-button">
+                                <a href="./games/pedra-papel-tesoura/index.html"><i class="fa-solid fa-play"></i>Jogar</a>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-bg"></div>
+                        <div class="card-info">
+                            <h5>sem jogo</h5>
+                            <div><span>Estratégia</span></div>
+                            <div class="card-button">
+                                <a><i class="fa-solid fa-play"></i>Jogar</a>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-bg"></div>
+                        <div class="card-info">
+                            <h5>sem jogo</h5>
+                            <div><span>Estratégia</span></div>
+                            <div class="card-button">
+                                <a><i class="fa-solid fa-play"></i>Jogar</a>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-bg"></div>
+                        <div class="card-info">
+                            <h5>sem jogo</h5>
+                            <div><span>Estratégia</span></div>
+                            <div class="card-button">
+                                <a><i class="fa-solid fa-play"></i>Jogar</a>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-bg"></div>
+                        <div class="card-info">
+                            <h5>sem jogo</h5>
+                            <div><span>Estratégia</span></div>
+                            <div class="card-button">
+                                <a><i class="fa-solid fa-play"></i>Jogar</a>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-bg"></div>
+                        <div class="card-info">
+                            <h5>sem jogo</h5>
+                            <div><span>Estratégia</span></div>
+                            <div class="card-button">
+                                <a><i class="fa-solid fa-play"></i>Jogar</a>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            
+        </section>
+
+        <footer>
+            <div class="historico">
+                <div class="historico-card">
+                    <div class="icone">
+                        <i class="fa-solid fa-dice" style= "color: #7C3AED;"></i>
+                    </div>
+                    <div class="hist-dados">
+                        <span>0</span>
+                        <p>Jogos Disponíveis</p>
+                    </div>
+                </div>
+                <div class="historico-card">
+                    <div class="icone">
+                        <i class="fa-regular fa-star" style= "color: #e0b105;"></i></i>
+                    </div>
+                    <div class="hist-dados">
+                        <span>0</span>
+                        <p>Favoritos</p>
+                    </div>
+                </div>
+                <div class="historico-card">
+                    <div class="icone">
+                        <i class="fa-solid fa-trophy" style= "color: #1fbd46;"></i>
+                    </div>
+                    <div class="hist-dados">
+                        <span>0</span>
+                        <p>Partidas Jogadas</p>
+                    </div>
+                </div>
+                <div class="historico-card">
+                    <div class="icone">
+                        <i class="fa-regular fa-clock" style= "color: #13b6e7;"></i>
+                    </div>
+                    <div class="hist-dados">
+                        <span>0h 0m</span>
+                        <p>Tempo de Jogo</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+<script src="./js/theme.js"></script>
+</body>
+
+</html>
